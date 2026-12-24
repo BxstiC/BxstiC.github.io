@@ -6,7 +6,7 @@
    Opción 2: escribe un correo. Al enviar se abrirá la app de correo del visitante.
      Ojo: ese correo queda visible para cualquiera.
    Si ambos están vacíos, el formulario no se muestra. */
-const FORMSPREE_ID = '';
+const FORMSPREE_ID = 'mnpvoegl';
 const CORREO = '';
 
 const root = document.documentElement;

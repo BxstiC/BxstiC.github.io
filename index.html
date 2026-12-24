@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bastián Contreras | Páginas web, automatización y APIs en Temuco</title>
+  <meta name="description" content="Portafolio de Bastián Contreras, estudiante de Ingeniería Informática en Temuco, Chile. Páginas web para negocios, automatización con Python y desarrollo de APIs.">
+  <link rel="canonical" href="https://bxstic.github.io/">
+  <meta name="theme-color" content="#edf2f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10201c" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:url" content="https://bxstic.github.io/">
+  <meta property="og:title" content="Bastián Contreras | Páginas web, automatización y APIs">
+  <meta property="og:description" content="Estudiante de Ingeniería Informática en Temuco, Chile. Mira mi trabajo y conversemos sobre tu proyecto.">
+  <meta property="og:image" content="https://bxstic.github.io/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Bastián Contreras. Páginas web, automatización y APIs. Temuco, Chile.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!-- Aplica el tema guardado antes de pintar la página, para evitar un destello -->
+  <script>try{var t=localStorage.getItem('tema');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Bastián Contreras",
+    "url": "https://bxstic.github.io/",
+    "sameAs": ["https://github.com/BxstiC"],
+    "address": {"@type": "PostalAddress", "addressLocality": "Temuco", "addressCountry": "CL"},
+    "knowsAbout": ["Python", "JavaScript", "HTML", "CSS", "SQL", "Docker", "Git"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="#inicio">Bastián Contreras</a>
+      <button class="btn-plain menu-btn" type="button" aria-expanded="false" aria-controls="menu" hidden>Menú</button>
+      <nav id="menu" aria-label="Principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <button class="btn-plain theme-btn" type="button" aria-label="Modo oscuro" hidden>Oscuro</button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section id="inicio" class="hero wrap">
+      <h1>Bastián <br>Contreras</h1>
+      <div class="hero-side">
+        <p class="lead">Hago páginas web para negocios, automatizo tareas repetitivas y construyo APIs. Estudio Ingeniería Informática en Temuco, Chile.</p>
+        <p class="actions">
+          <a class="btn" href="#contacto">Cuéntame tu proyecto</a>
+          <a class="link" href="#proyectos">Ver mi trabajo</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="band">
+      <div class="wrap split">
+        <h2>Sobre mí</h2>
+        <div class="prose">
+          <!-- FOTO (opcional): guarda tu imagen como foto.jpg y descomenta la línea siguiente
+          <img class="photo" src="foto.jpg" alt="Retrato de Bastián Contreras" width="160" height="160" loading="lazy">
+          -->
+          <p>Soy estudiante de tercer año de Ingeniería Informática. Lo que más me gusta es el backend: armar APIs, trabajar con bases de datos y entender por qué algo se cayó.</p>
+          <p>También hago páginas web y scripts para negocios y personas que necesitan resolver algo puntual.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="wrap split">
+      <h2>Servicios</h2>
+      <dl class="services">
+        <div>
+          <dt>Páginas web para negocios</dt>
+          <dd>Sitios y landing pages para mostrar lo que vendes y que te puedan contactar, también desde el celular.</dd>
+        </div>
+        <div>
+          <dt>Scripts y automatización</dt>
+          <dd>Si todas las semanas ordenas archivos, juntas planillas o armas el mismo reporte, puedo hacer un programa en Python que lo haga por ti.</dd>
+        </div>
+        <div>
+          <dt>APIs y backend</dt>
+          <dd>APIs en Python con base de datos PostgreSQL, para tu página, tu app o un sistema interno.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="proyectos" class="band">
+      <div class="wrap">
+        <h2>Proyectos</h2>
+
+        <!-- PROYECTO: para agregar otro, copia este <article> completo.
+             El <figure class="demo"> es opcional: bórralo en los demás. -->
+        <article class="project">
+          <div class="project-text">
+            <h3>Alertas Vecinales</h3>
+            <p class="note">Proyecto universitario individual, Taller de Diseño de Sistemas</p>
+            <p>Una API donde los vecinos publican avisos, como cortes de agua o emergencias. Tenía que seguir funcionando aunque se cayera una parte, así que le puse dos copias de la aplicación y una réplica de la base de datos. Después las fui apagando para ver qué pasaba.</p>
+            <p>En el diagrama puedes botar una parte y ver por dónde siguen las peticiones.</p>
+            <ul class="tags" aria-label="Tecnologías">
+              <li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker</li><li>NGINX</li><li>Traefik</li>
+            </ul>
+            <p><a class="link" href="https://github.com/BxstiC/alertas-comunitarias">Ver el código en GitHub</a></p>
+          </div>
+
+          <figure class="demo" data-falla="ninguna">
+            <div class="demo-controls" role="group" aria-label="Simular una falla" hidden>
+              <button type="button" data-set="ninguna" aria-pressed="true">Todo funciona</button>
+              <button type="button" data-set="app" aria-pressed="false">Cae app-1</button>
+              <button type="button" data-set="base" aria-pressed="false">Cae la base</button>
+            </div>
+            <svg viewBox="0 0 360 380" role="img" aria-label="Diagrama: las peticiones entran por Traefik, NGINX las reparte entre app-1 y app-2, y ambas usan una base primaria y una réplica.">
+              <g class="edges">
+                <path d="M180 54V98"/>
+                <path class="de-app1" d="M180 144L90 198"/>
+                <path d="M180 144L270 198"/>
+                <path class="de-app1 a-base" d="M90 244V318"/>
+                <path class="de-app1" d="M90 244L270 318"/>
+                <path class="a-base" d="M270 244L90 318"/>
+                <path d="M270 244V318"/>
+                <path class="a-base replica" d="M160 345H200"/>
+              </g>
+              <g class="node"><rect x="100" y="8" width="160" height="46" rx="6"/><text x="180" y="36">Traefik (entrada)</text></g>
+              <g class="node"><rect x="100" y="98" width="160" height="46" rx="6"/><text x="180" y="126">NGINX (reparte)</text></g>
+              <g class="node n-app1"><rect x="20" y="198" width="140" height="46" rx="6"/><text x="90" y="226">app-1</text></g>
+              <g class="node"><rect x="200" y="198" width="140" height="46" rx="6"/><text x="270" y="226">app-2</text></g>
+              <g class="node n-base"><rect x="20" y="318" width="140" height="54" rx="6"/><text x="90" y="350">Base primaria</text></g>
+              <g class="node n-replica"><rect x="200" y="318" width="140" height="54" rx="6"/><text class="replica-label" x="270" y="350">Réplica</text></g>
+            </svg>
+            <figcaption aria-live="polite">NGINX reparte las peticiones entre dos copias de la aplicación. Se escribe en la base primaria y se lee de la réplica.</figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section id="habilidades" class="wrap split">
+      <h2>Habilidades</h2>
+      <dl class="skills">
+        <div><dt>Web</dt><dd>HTML, CSS, JavaScript</dd></div>
+        <div><dt>Backend</dt><dd>Python, FastAPI</dd></div>
+        <div><dt>Datos</dt><dd>SQL, PostgreSQL</dd></div>
+        <div><dt>Herramientas</dt><dd>Git, Docker</dd></div>
+      </dl>
+    </section>
+
+    <section id="contacto" class="contact">
+      <div class="wrap split">
+        <div>
+          <h2>Contacto</h2>
+          <p>Escríbeme qué necesitas y para cuándo.</p>
+          <p><a class="link" href="https://github.com/BxstiC">Mi perfil en GitHub</a></p>
+        </div>
+        <div>
+          <!-- Se muestra mientras no configures el formulario en script.js -->
+          <p id="form-off" class="form-off">El formulario de contacto estará disponible pronto.</p>
+
+          <form id="form" hidden>
+            <p>
+              <label for="nombre">Nombre</label>
+              <input id="nombre" name="nombre" autocomplete="name" required maxlength="100">
+            </p>
+            <p>
+              <label for="email">Tu correo</label>
+              <input id="email" name="email" type="email" autocomplete="email" required maxlength="150">
+            </p>
+            <p>
+              <label for="mensaje">¿Qué necesitas?</label>
+              <textarea id="mensaje" name="mensaje" rows="5" required maxlength="3000"></textarea>
+            </p>
+            <!-- Trampa para bots: las personas no la ven -->
+            <p class="trap" aria-hidden="true"><label>No llenar <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+            <button class="btn" type="submit">Enviar mensaje</button>
+            <p id="form-status" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>Bastián Contreras, Temuco, Chile</p>
+    <p><a href="#inicio">Volver arriba</a></p>
+  </footer>
+</body>
+</html>
